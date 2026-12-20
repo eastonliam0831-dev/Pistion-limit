@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "pistonlimit",
+  "version": "${version}",
+  "name": "Piston Limit (Client)",
+  "description": "Lightweight client-side mod that raises the piston push limit (default 12). Works in singleplayer and LAN-host worlds. Edit config/pistonlimit.properties to change the limit.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.pistonlimit.PistonLimitClient"] },
+  "mixins": ["pistonlimit.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~26.4" }
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.pistonlimit.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PistonStructureResolverMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
